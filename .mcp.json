@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "rundrill-polish": {
+      "type": "http",
+      "url": "https://mcp.rundrill.com/lang/polish"
+    }
+  }
+}
